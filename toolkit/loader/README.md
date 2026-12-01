@@ -8,7 +8,7 @@ O Loader instala a extensão em `%LOCALAPPDATA%\SPXToolkit\extension` e registra
 2. Execute `Instalar SPX Toolkit.bat`.
 3. Carregue `%LOCALAPPDATA%\SPXToolkit\extension` em `chrome://extensions/` usando **Carregar sem compactação**.
 
-O canal de atualização usa o repositório público `iggr1/spx-extension-hub`, portanto os computadores não precisam armazenar token do GitHub.
+O canal de atualização usa o repositório público `iggr1/spx-toolkit-lsc-19`, portanto os computadores não precisam armazenar token do GitHub.
 
 A extensão possui ID estável definido pelo campo `key` do `manifest.json`; o mesmo ID é usado no `allowed_origins` do Native Messaging host.
 

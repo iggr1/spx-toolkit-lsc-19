@@ -2,7 +2,7 @@ param([string]$InstallRoot = "$env:LOCALAPPDATA\SPXToolkit")
 
 $ErrorActionPreference = 'Stop'
 $NativeHostName = 'com.spx.toolkit.updater'
-$Repository = 'iggr1/spx-extension-hub'
+$Repository = 'iggr1/spx-toolkit-lsc-19'
 $Branch = 'main'
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $ToolkitRoot = Split-Path -Parent $ScriptDir

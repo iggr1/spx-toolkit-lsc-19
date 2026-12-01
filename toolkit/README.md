@@ -1,10 +1,10 @@
 # SPX Toolkit
 
-Extensão Chrome Manifest V3 com atualização automática a partir do repositório `iggr1/spx-extension-hub`.
+Extensão Chrome Manifest V3 com atualização automática a partir do repositório `iggr1/spx-toolkit-lsc-19`.
 
 ## Estrutura
 
-- `toolkit/extension/`: código-fonte da extensão.
+- `toolkit/extension/`: pasta reservada ao código-fonte da extensão, disponível no ZIP completo de distribuição.
 - `toolkit/loader/`: instalador Windows e Native Messaging host.
 - `toolkit/update.json`: versão publicada no canal estável.
 - `toolkit/update-package/`: pacote aplicado pelos computadores instalados.
@@ -13,7 +13,7 @@ Extensão Chrome Manifest V3 com atualização automática a partir do repositó
 
 ## Instalação
 
-1. Baixe o pacote de distribuição do SPX Toolkit.
+1. Extraia o ZIP completo de distribuição do SPX Toolkit. O pacote incremental publicado neste repositório depende dos arquivos da instalação existente, como o popup e as etiquetas.
 2. Execute `toolkit/loader/Instalar SPX Toolkit.bat`.
 3. Abra `chrome://extensions/`, habilite o modo do desenvolvedor e carregue `%LOCALAPPDATA%\SPXToolkit\extension` sem compactação.
 
@@ -31,7 +31,7 @@ A extensão consulta o Loader a cada 10 minutos. O Loader:
 6. mantém até 3 backups;
 7. responde à extensão, que executa `chrome.runtime.reload()`.
 
-Para publicar uma versão nova, altere a extensão, incremente `version` no `manifest.json` e execute `toolkit/publish-update.ps1` em um clone completo do repositório.
+Para publicar uma versão nova, altere a extensão, incremente `version` no `manifest.json` e execute `toolkit/publish-update.ps1` em um clone do repositório com a pasta `toolkit/extension/` completa, incluindo os assets do ZIP de distribuição.
 
 ## Assets binários
 
